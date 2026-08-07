@@ -38,6 +38,8 @@ import re
 import sys
 import fitz  # PyMuPDF
 
+import utils.transport
+import utils.session
 DEFAULT_PDF = os.path.expanduser(r"~\Downloads\IFCT2017.pdf")
 OUT = os.path.join(os.path.dirname(__file__), "data", "ifct2017_foods.csv")
 
